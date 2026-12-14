@@ -1,7 +1,7 @@
 import axios from 'axios';
 
 const itRequestClient = axios.create({
-  baseURL: 'http://192.168.5.70:8085/Report/rest/ITRequest',
+  baseURL: import.meta.env.VITE_API_BASE || 'http://192.168.5.70:8085/Report/rest/ITRequest',
   withCredentials: true,
   headers: {
     'Content-Type': 'application/json; charset=UTF-8',

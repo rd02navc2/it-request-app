@@ -3,6 +3,7 @@ import { createRouter, createWebHashHistory } from 'vue-router'
 /** group 僅用於側邊選單分組標題 */
 export const menus = [
   { path: '/', title: '首頁', component: () => import('./views/Home.vue') },
+  { path: '/dashboard', title: '儀表板', component: () => import('./views/Dashboard.vue') },
   { path: '/it-request-page', title: '資訊需求單管理頁面', component: () => import('./views/ITRequestPage.vue') }
 
 
